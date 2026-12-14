@@ -1,0 +1,12 @@
+# Secrets and personal settings: never commit these
+.env
+.env.*
+copycheck.config.json
+
+# Run-time data: every job holds the text of a site you checked
+jobs/
+state/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

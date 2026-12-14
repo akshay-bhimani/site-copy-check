@@ -1,0 +1,42 @@
+[
+  {
+    "chunk": 1,
+    "findings": [
+      {
+        "segmentId": "p1-s8",
+        "wrong": "Order Onilne",
+        "correct": "Order Online",
+        "type": "Spelling",
+        "why": "\"Online\" is misspelt."
+      },
+      {
+        "segmentId": "p1-s7",
+        "wrong": "is made form local flour",
+        "correct": "is made from local flour",
+        "type": "Wrong word",
+        "why": "\"form\" should be \"from\"."
+      },
+      {
+        "segmentId": "p3-s7",
+        "wrong": "start at $45 and feeds up to",
+        "correct": "start at $45 and feed up to",
+        "type": "Grammar",
+        "why": "The platters feed people, so the verb is \"feed\"."
+      },
+      {
+        "segmentId": "p2-s7",
+        "wrong": "We have been baking in the same shop",
+        "correct": "We have been baking at the same shop",
+        "type": "Grammar",
+        "why": "A finding whose quote was tidied: the page says \"We has been\", so this text is not on it."
+      },
+      {
+        "segmentId": "p2-s9",
+        "wrong": "proved overnite",
+        "correct": "proved overnight",
+        "type": "Spelling",
+        "why": "An invented finding: the page already says \"overnight\"."
+      }
+    ]
+  }
+]

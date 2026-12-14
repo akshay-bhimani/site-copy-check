@@ -1,0 +1,7 @@
+# Everything is stored and checked out with LF line endings, on every machine. The fixtures
+# and example pages are what the parsers are tested against, and the tests pin exact segment
+# counts and exact text, so a checkout that rewrote their line endings could change the data
+# under the tests while the code is perfectly correct.
+* text=auto eol=lf
+fixtures/** text eol=lf
+examples/** text eol=lf

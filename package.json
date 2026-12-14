@@ -1,0 +1,20 @@
+{
+  "name": "site-copy-check",
+  "version": "1.0.0",
+  "description": "Proofreads the public copy of a website: fixed rules find the mechanical errors, a language model you run yourself judges the rest, and every finding must quote text that is really on the page.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node scripts/demo.mjs"
+  },
+  "author": "Akshay Bhimani (https://github.com/akshay-bhimani)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshay-bhimani/site-copy-check.git"
+  },
+  "homepage": "https://github.com/akshay-bhimani/site-copy-check"
+}
